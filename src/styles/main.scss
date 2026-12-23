@@ -1,5 +1,14 @@
 @use "fonts";
 @use "loader";
+@use "home";
+@use "colors";
+@use "structure";
+
+// *,
+// *::before,
+// *::after {
+//   box-sizing: border-box;
+// }
 
 html,
 body {
@@ -10,5 +19,11 @@ body {
 }
 
 a {
-  text-decoration: none;
+  all: unset;
+  cursor: pointer;
+}
+
+button {
+  all: unset;
+  cursor: pointer;
 }

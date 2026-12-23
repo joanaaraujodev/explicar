@@ -1,0 +1,96 @@
+@use "colors" as *;
+@use "structure" as *;
+
+.master {
+  display: grid;
+  grid-template-rows: auto auto auto;
+  grid-template-areas:
+    "nav"
+    "hero"
+    "footer";
+  width: 100%;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.footer_container {
+  padding: 32px 32px 16px 32px;
+  // width: 100%;
+  // max-width: 100vw;
+  min-height: 40vh;
+  height: auto;
+  box-sizing: border-box;
+  grid-area: footer;
+  background-color: $blue;
+  border-radius: 30px;
+  background-image: url("../assets/assets-footer/hcBig.png");
+  background-size: 70% auto;
+  background-position: 40% 0%;
+  background-repeat: no-repeat;
+  color: $white;
+  position: relative;
+  font-size: 12px;
+  @include flex(space-between, column, center, auto);
+  .footer_row1 {
+    @include flex(center, row, top, 20%);
+    // padding: 0 10%;
+    width: 100%;
+    .footer_otherlinks {
+      @include flex(flex-start, column, end, 1rem);
+    }
+
+    .footer_otherlinks-1 {
+      @include flex(center, row, end, 0.3rem);
+
+      img {
+        width: 100%;
+        max-width: 40px;
+        opacity: 1;
+        transition: opacity 0.3s ease;
+
+        &:hover {
+          opacity: 0.5;
+        }
+      }
+    }
+
+    .footer_column1,
+    .footer_info {
+      @include flex(flex-start, column, flex-start, 0.5rem);
+    }
+
+    .footer_info_detail {
+      @include flex(flex-start, row, top, 1.5rem);
+    }
+
+    .footer_shedule {
+      @include flex(start, column, start, auto);
+    }
+    .footer_section3_backtotop {
+      align-self: self-start;
+      position: absolute;
+      right: 2rem;
+      img {
+        width: 100%;
+        max-width: 40px;
+        opacity: 1;
+        transition: opacity 0.3s ease;
+
+        &:hover {
+          opacity: 0.6;
+        }
+      }
+    }
+  }
+  .footer_row2 {
+    @include flex(space-between, column, center, 1rem);
+  }
+  .footer_row3 {
+    padding: 10%;
+    width: 100%;
+    @include flex(space-between, row, center, auto);
+  }
+  .nav_container {
+    @include flex(space-between, column, left, auto);
+  }
+}

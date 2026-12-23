@@ -5,7 +5,13 @@
     "subject": "Educação especial",
     "info": "Apoio Educativo Especializado e Individualizado",
     "bio": "Apoio individualizado, adaptado às necessidades e potencialidades de cada aluno.\n\nSou professora de Educação Especial, com duas pós-graduações nesta área: uma no domínio Cognitivo-Motor e outra no domínio da Visão. Atualmente, exerço funções no ensino público, na área da Educação Especial – domínio da Visão. Ao longo do meu percurso profissional, desenvolvi também experiência em colégios e numa clínica terapêutica, acompanhando crianças e jovens com diferentes necessidades e dificuldades de aprendizagem.\nParalelamente à atividade docente, dedico-me ao apoio especializado e individualizado de alunos, nomeadamente com perturbações específicas da aprendizagem (como a dislexia), perturbações da linguagem, perturbação de hiperatividade e défice de atenção (PHDA) e dificuldades ao nível do desenvolvimento cognitivo.\nO meu trabalho assenta numa intervenção personalizada, procurando identificar as potencialidades e dificuldades de cada aluno, desenvolver estratégias adequadas e promover a autonomia, a motivação e o sucesso nas aprendizagens.\nCada aluno é único. A minha missão é ajudá-lo a descobrir o seu potencial e a aprender com confiança!",
-    "tags": ["Ensino Personalizado", "Educação Especial","Certificada","Domínio da Visão", "Apoio Individualizado"],
+    "tags": [
+      "Ensino Personalizado",
+      "Educação Especial",
+      "Certificada",
+      "Domínio da Visão",
+      "Apoio Individualizado"
+    ],
     "photo": "src/assets/explicadores/simulacao-mulher.jpg"
   },
   {
@@ -14,17 +20,27 @@
     "subject": "Biologia e Geologia",
     "info": "Preparação para o Exame Nacional de Biologia e Geologia (702)",
     "bio": "Cada aluno é capaz de ir mais longe do que imagina!\n\nSou bióloga e explicadora de Biologia e Geologia do ensino secundário, com muitos anos de experiência. Sei que o caminho até ao Exame Nacional pode ser exigente e, como tal, é imprescindível haver motivação para relacionar os conteúdos e atingir bons resultados. Por isso, começo sempre por conhecer o aluno de forma a construirmos juntos um plano à medida.\n\nAjudo cada aluno a transformar o que sabe em respostas rigorosas e detalhadas, com base nos critérios de classificação do IAVE. É aí que se conquistam as notas que abrem a porta de Medicina e de outros cursos exigentes.\nComo posso ajudar: Exame Nacional de Biologia e Geologia (702)- acompanhamento regular e Cursos de Alto Desempenho, individuais ou em pequeno grupo; Aprofundamento em Biologia - para quem quer ir além do programa; Dificuldades de Aprendizagem - formação especializada em dislexia, disortografia, discalculia e PHDA.\n\nPara alunos do 10.º e 11.º anos e para quem já terminou o Secundário. Presencial na Boavista (Porto) ou online.",
-    "tags": ["Preparação para exame", "10º ano | 11ª ano | +","Certificada","Ensino Personalizado", "Acompanhamento regular", "Estratégias adaptadas", "Presencial e Remoto","Ensino adaptado", "Blocos especiais exame"],
+    "tags": [
+      "Preparação para exame",
+      "10º ano | 11ª ano | +",
+      "Certificada",
+      "Ensino Personalizado",
+      "Acompanhamento regular",
+      "Estratégias adaptadas",
+      "Presencial e Remoto",
+      "Ensino adaptado",
+      "Blocos especiais exame"
+    ],
     "photo": "src/assets/explicadores/simulacao-mulher.jpg"
   },
   {
     "id": "3",
     "name": "Henrique",
-    "subject": "Matemática e Geometria Descritiva",
-    "info": "Professor de várias disciplinas e Fundador da Academia.",
+    "subject": "A Academia",
+    "info": "Várias disciplinas",
     "bio": "Estudei no Garcia de Orta e Engenharia Mecânica na Faculdade de Engenharia do Porto, tal como muitos dos meus alunos. Devo tudo o que sou e sei aos meus pais e professores por quem tenho profunda admiração!\n\nDei a minha primeira explicação em 1990 como hobby e nunca mais parei. Com os meus alunos, fiz coisas incríveis ao longo dos anos, entre as quais o carro Golfinho e o Banco do Livro que ainda hoje funciona nas minhas instalações.\n\nA Academia — Aqui estuda-se!\n\nÉ o resultado da minha experiência de professor e é a palavra que melhor descreve o meu espaço: um local de estudo intensivo, onde cada aluno encontra a ajuda de que precisa.\n\nEu ensino Matemática e Geometria Descritiva (e muito mais), rodeado de alunos, ex-alunos e amigos, formando uma comunidade que gosta de aprender e ensinar todas as disciplinas.",
-    "tags": ["Experiência desde 1990", "Ensino Secundário e Superior","Certificado","Várias disciplinas", "Fundador da Academia", "Apoio personalizado"],
-    "btns": ["Banco do Livro", "Reutilizar","Golfinho"],
+    "tags": ["Desde 1990", "Do 9º ao 12º ano", "Estudo intensivo"],
+    "btns": ["Banco do Livro", "Reutilizar", "Golfinho"],
     "photo": "src/assets/explicadores/simulacao-homem.jpg"
   },
   {
@@ -33,7 +49,13 @@
     "subject": "Matemática A, B e MACS",
     "info": "Especializada em explicações individuais e preparação para Exames Nacionais.",
     "bio": "Comecei a ensinar Matemática em escolas do Porto ainda no terceiro ano da faculdade. Desde então, o meu percurso profissional fez-se sempre no ensino, quer em escolas públicas, quer em escolas privadas, e sempre a par das explicações individuais de Matemática, em centros de estudo e ao domicílio, em todos os níveis de escolaridade.\n\nTrabalho com a Matemática há mais de quarenta anos. Hoje dou explicações individuais de Matemática A, Matemática B e MACS, e preparo os alunos para os Exames Nacionais.\n\nA Matemática não ensina só a combinar números: ensina a pensar!",
-    "tags": ["Ensino Personalizado", "Aulas Individuais","Certificada","Domicílio", "Exames nacionais"],
+    "tags": [
+      "Ensino Personalizado",
+      "Aulas Individuais",
+      "Certificada",
+      "Domicílio",
+      "Exames nacionais"
+    ],
     "photo": "src/assets/explicadores/simulacao-mulher.jpg"
   },
   {
@@ -42,7 +64,13 @@
     "subject": "Inglês",
     "info": "Preparação para testes e exames",
     "bio": "Após uma longa carreira como professora de Inglês, hoje continuo a ensinar pelo gosto de transmitir o que sei.\n\nDou explicações a alunos do 1.º ciclo ao secundário: preparação para os testes da escola e para o Exame Nacional de Inglês do 11.º ano. Preparo também para os exames de certificação de Cambridge, B2 First e C1 Advanced.\n\nTrabalho a gramática e o vocabulário com método, e dou à oralidade o espaço que nem sempre tem nas aulas.\n\nAulas individuais ou em pares, ao ritmo de cada aluno.",
-    "tags": ["Ensino Personalizado", "Do 1ºciclo ao secundário","Preparação para exames","Foco na oralidade", "Aulas individuais/pares"],
+    "tags": [
+      "Ensino Personalizado",
+      "Do 1ºciclo ao secundário",
+      "Preparação para exames",
+      "Foco na oralidade",
+      "Aulas individuais/pares"
+    ],
     "photo": "src/assets/explicadores/simulacao-mulher.jpg"
   },
   {
@@ -51,7 +79,14 @@
     "subject": "Português e Filosofia",
     "info": "Explicações com dedicação, empatia e acompanhamento personalizado.",
     "bio": "Explicar não é apenas dar matéria. É perceber que, por detrás de cada dificuldade, existe uma pessoa, uma história. É olhar para o aluno como um todo, com paciência, empatia e experiência. É transmitir conhecimentos, mas também confiança e motivação.\n\nEm Português, ajudo a compreender, interpretar e escrever melhor. Em Filosofia, procuro desenvolver o pensamento crítico, a reflexão e a argumentação.\n\nCada aluno é único e merece um acompanhamento individualizado. As explicações são adaptadas ao seu ritmo, às suas necessidades e aos seus objetivos. A meta é superar dificuldades, ganhar autonomia e conquistar melhores resultados.\nMais do que explicar, é ajudar a crescer, pensar e comunicar melhor.Acompanhamento individualizado com dedicação e confiança.",
-    "tags": ["Adaptação", "Pensamento crítico","Certificada","Ensino Personalizado", "Método Personalizado","Aulas Individuais"],
+    "tags": [
+      "Adaptação",
+      "Pensamento crítico",
+      "Certificada",
+      "Ensino Personalizado",
+      "Método Personalizado",
+      "Aulas Individuais"
+    ],
     "photo": "src/assets/explicadores/simulacao-mulher.jpg"
   },
   {
@@ -60,7 +95,14 @@
     "subject": "Matemática",
     "info": "Explicações de ensino secundário e superior",
     "bio": "Sou licenciado em Matemática pela Faculdade de Ciências da Universidade do Porto e mestre em Matemática – Educação pela Universidade Portucalense.\n\nDedico-me ao ensino e à explicação de Matemática e acompanho alunos do ensino secundário e do ensino superior. No ensino superior, tenho experiência nas áreas da Matemática e da Estatística, assim como em Cálculo Financeiro.\n\nAcredito que todos podem aprender Matemática, desde que tenham o acompanhamento adequado. Nas minhas explicações, privilegio uma abordagem prática, clara e personalizada, adaptada ao ritmo e às necessidades de cada aluno. O meu objetivo é ajudar cada aluno a alcançar as suas metas académicas.\n\nNo plano pessoal, gosto de desporto e de música, aprecio caminhadas na natureza e acho precioso o tempo dedicado aos amigos e à família.",
-    "tags": ["Ensino Secundário e Superior", "Adaptação","Certificado","Abordagem prática", "Estatística","Cálculo Financeiro"],
+    "tags": [
+      "Ensino Secundário e Superior",
+      "Adaptação",
+      "Certificado",
+      "Abordagem prática",
+      "Estatística",
+      "Cálculo Financeiro"
+    ],
     "photo": "src/assets/explicadores/simulacao-homem.jpg"
   },
   {
@@ -69,31 +111,64 @@
     "subject": "Geometria Descritiva",
     "info": "Aprender a pensar, visualizar e resolver com autonomia.",
     "bio": "Sou explicadora de Geometria Descritiva há 16 anos e docente da disciplina há 6.\n\nNo ensino da Geometria Descritiva, considero fundamental fomentar a autonomia do raciocínio dedutivo do aluno. Por isso, nem sempre lhe revelo de antemão o processo de resolução de um exercício: deixo que seja ele a encontrá-lo, e só no final verificamos se o resolveu corretamente.\n\nNo início da aprendizagem, é fundamental estabelecer a relação contínua entre o espaço tridimensional e o espaço bidimensional, onde todos os exercícios são resolvidos — por isso, apresento sempre esquemas desenhados em perspetiva. À medida que o programa avança, recorro cada vez menos a eles, mais uma vez para promover a autonomia do pensamento espacial do aluno.",
-    "tags": ["Ensino Personalizado", "Aulas Individuais","Docente da área","Promove autonomia", "Relação contínua","Pensamento espacial","Ensino Secundário e superior"],
+    "tags": [
+      "Ensino Personalizado",
+      "Aulas Individuais",
+      "Docente da área",
+      "Promove autonomia",
+      "Relação contínua",
+      "Pensamento espacial",
+      "Ensino Secundário e superior"
+    ],
     "photo": "src/assets/explicadores/simulacao-mulher.jpg"
-  }, {
+  },
+  {
     "id": "9",
     "name": "Júlio",
     "subject": "Física e Química",
     "info": "Explicações em várias línguas, com rigor e dedicação.",
     "bio": "Sou engenheiro químico, formado pela Faculdade de Engenharia da Universidade do Porto, e associado efetivo da APPFQ – Associação Portuguesa de Professores de Física e de Química.\n\nDou explicações de Física e Química dos currículos oficiais portugueses, no ensino secundário e nos primeiros anos do ensino superior, e das áreas científicas dos currículos de Cambridge.As explicações podem também ser dadas em francês, inglês e espanhol.",
-    "tags": ["Ensino Personalizado", "Aulas Individuais","Certificado","Várias línguas", "Currículos portugueses","Currículos de Cambridge", "Ensino secundário","1.os anos ensino superior"],
+    "tags": [
+      "Ensino Personalizado",
+      "Aulas Individuais",
+      "Certificado",
+      "Várias línguas",
+      "Currículos portugueses",
+      "Currículos de Cambridge",
+      "Ensino secundário",
+      "1.os anos ensino superior"
+    ],
     "photo": "src/assets/explicadores/simulacao-homem.jpg"
-  }, {
+  },
+  {
     "id": "10",
     "name": "Helena M.",
     "subject": "Matemática e Economia",
     "info": "Experiência, dedicação e acompanhamento personalizado.",
     "bio": "Ao longo destes quase 40 anos como explicadora de Matemática e, posteriormente, de Economia, ajudei muitos alunos a superar bloqueios e a ganhar confiança.\n\nAcompanhar a evolução e o sucesso académico de cada um continua a ser a minha maior motivação e a razão pela qual gosto tanto do que faço. Sinto orgulho em fazer parte do percurso educativo de várias gerações, contribuindo, de alguma forma, para a sua evolução na aprendizagem e também pessoal, com objetivos de vida bem definidos.\n\nAcredito que todos têm possibilidade de crescer, e a minha experiência ajudou-me a identificar rapidamente as dificuldades de cada um, para que, em conjunto, se desenvolvam a autonomia e o pensamento crítico.",
-    "tags": ["Experiência", "Aulas Individuais","Certificada","Várias gerações", "Superação de bloqueios","Apoio personalizado"],
+    "tags": [
+      "Experiência",
+      "Aulas Individuais",
+      "Certificada",
+      "Várias gerações",
+      "Superação de bloqueios",
+      "Apoio personalizado"
+    ],
     "photo": "src/assets/explicadores/simulacao-mulher.jpg"
-  }, {
+  },
+  {
     "id": "11",
     "name": "Liliana",
     "subject": "Matemática A",
     "info": "Experiência no ensino do currículo de Cambridge (IGCSE e A Level Mathematics)",
     "bio": "Sou licenciada em Matemática (ramo educacional) pela Faculdade de Ciências da Universidade do Porto. Foi nas explicações que, em 2007, encontrei a melhor forma de viver a minha paixão pelo ensino e pela Matemática.\n\nTrabalho desde então quer com alunos do currículo nacional, quer com alunos do ensino internacional.Em relação ao currículo nacional, o meu foco principal é a disciplina de Matemática A, do ensino secundário. No internacional, tenho vasta experiência no ensino do currículo de Cambridge (IGCSE e A Level Mathematics).\n\nPrivilegio aulas individuais, personalizadas e adaptadas às necessidades e objetivos de cada aluno. Uma aprendizagem contínua e estruturada, com rigor e compromisso de ambas as partes!",
-    "tags": ["Ensino Personalizado", "Aulas Individuais","Certificada","Ensino secundário", "Nacional e Internacional"],
+    "tags": [
+      "Ensino Personalizado",
+      "Aulas Individuais",
+      "Certificada",
+      "Ensino secundário",
+      "Nacional e Internacional"
+    ],
     "photo": "src/assets/explicadores/simulacao-mulher.jpg"
   }
 ]
