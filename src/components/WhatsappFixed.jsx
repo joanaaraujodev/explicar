@@ -1,4 +1,4 @@
-import whatsapp from "../assets/social-icons/whatsapp.png";
+import whatsapp from "../assets/social-icons/whatsappFixed.png";
 
 function WhatsappFixed() {
   return (
