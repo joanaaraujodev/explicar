@@ -23,7 +23,7 @@ function Footer() {
         <div className="footer_column1">
           <strong className="footer_title">Menu</strong>
 
-          <NavFootLinks />
+          <NavFootLinks className="footer_menu" />
         </div>
         <div className="footer_info">
           <strong className="footer_title">Fale Connosco</strong>

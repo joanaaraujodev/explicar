@@ -14,10 +14,12 @@ import "./styles/main.scss";
 // Components
 import NavBar from "./components/NavBar";
 import Footer from "./components/Footer";
+import WhatsappFixed from "./components/WhatsappFixed";
 
 function App() {
   return (
     <main className="master">
+      <WhatsappFixed />
       <NavBar />
       <Routes>
         <Route path="/" element={<Homepage />} />
