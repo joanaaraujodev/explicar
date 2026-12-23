@@ -1,6 +1,6 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import { BrowserRouter, Route, Routes, useLocation } from "react-router";
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 
 // pages
 import Homepage from "./pages/Homepage";
@@ -9,16 +9,15 @@ import HenriqueProjectPage from "./pages/HenriqueProjectPage";
 import NotFoundPage from "./pages/NotFoundPage";
 
 //styles
-import './styles/main.scss'
+import "./styles/main.scss";
 
 // Components
 import NavBar from "./components/NavBar";
 import Footer from "./components/Footer";
 
 function App() {
-
   return (
-    <main>
+    <main className="master">
       <NavBar />
       <Routes>
         <Route path="/" element={<Homepage />} />
