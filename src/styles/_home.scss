@@ -9,8 +9,57 @@
     "hero"
     "footer";
   width: 100%;
-  padding: 16px;
+  padding: 32px 16px;
   box-sizing: border-box;
+}
+
+.nav_container {
+  @include flex(space-between, row, center, auto);
+  padding: 0 16px;
+  .nav_menu {
+    @include flex(space-between, row, center, 2rem);
+    a {
+      @include flex(space-between, row, center, 0.5rem);
+      color: $blue;
+      font-size: 10px;
+      font-weight: 600;
+      strong {
+        font-weight: 600;
+        font-size: 20px;
+        color: $yellow;
+      }
+      img {
+        width: 100%;
+        max-width: 2.2rem;
+      }
+    }
+  }
+}
+.nav-arrow {
+  width: 2.2rem;
+  height: auto;
+  overflow: visible;
+
+  .arrow-blue {
+    fill: #96d2cb;
+  }
+
+  .arrow-yellow {
+    fill: #ffab38;
+    opacity: 0;
+    transform: scaleY(0);
+    transform-origin: top;
+    transform-box: fill-box;
+
+    transition:
+      transform 0.4s ease,
+      opacity 0.2s ease;
+  }
+}
+
+.nav_link:hover .nav-arrow .arrow-yellow {
+  opacity: 1;
+  transform: scaleY(1);
 }
 
 .footer_container {
@@ -86,11 +135,10 @@
     @include flex(space-between, column, center, 1rem);
   }
   .footer_row3 {
-    padding: 0 10%;
     width: 100%;
-    @include flex(space-between, row, center, auto);
+    @include flex(center, row, center, 20%);
   }
-  .nav_container {
+  .footer_menu {
     @include flex(space-between, column, left, auto);
   }
 }
