@@ -13,6 +13,16 @@
   box-sizing: border-box;
 }
 
+.whatsapp-fixed {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  img {
+    width: 100%;
+    max-width: 4rem;
+  }
+}
+
 .nav_container {
   @include flex(space-between, row, center, auto);
   padding: 0 16px;
